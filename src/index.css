@@ -1,0 +1,107 @@
+@import "tailwindcss";
+@custom-variant dark (&:where(.dark, .dark *));
+
+@theme {
+  --font-display: "Plus Jakarta Sans", system-ui, -apple-system, sans-serif;
+  --font-sans: "Manrope", system-ui, -apple-system, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+
+  --color-obsidian: #110f12;
+  --color-rail: #171418;
+  --color-surface: #1e1a20;
+  --color-elevated: #262129;
+
+  --color-blush: #f2b6c6;
+  --color-blush-bright: #f8cfd9;
+  --color-blush-deep: #d98ea4;
+  --color-blush-wash: rgba(242, 182, 198, 0.085);
+
+  --color-ink: #f5eff1;
+  --color-ink-muted: #b8adb2;
+  --color-ink-dim: #8a7f85;
+
+  --color-line: rgba(244, 194, 206, 0.12);
+  --color-line-strong: rgba(244, 194, 206, 0.28);
+  --color-line-subtle: rgba(255, 255, 255, 0.06);
+
+  --color-confirmed: #9fd4b6;
+  --color-proposed: #e6c88a;
+  --color-unresolved: #f2a8b8;
+  --color-danger: #f28b96;
+}
+
+@layer base {
+  html,
+  body,
+  #root {
+    height: 100%;
+    background-color: #110f12;
+    color: #f5eff1;
+    font-family: var(--font-sans);
+    letter-spacing: 0.01em;
+  }
+
+  h1,
+  h2,
+  h3,
+  h4 {
+    font-family: var(--font-display);
+    text-wrap: balance;
+  }
+
+  * {
+    border-color: rgba(244, 194, 206, 0.11);
+  }
+
+  :focus-visible {
+    outline: 1.5px solid #f2b6c6;
+    outline-offset: 2px;
+  }
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+/* Refined dark studio scrollbars */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background: rgba(242, 182, 198, 0.14);
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(242, 182, 198, 0.28);
+}
+
+/* Subtle architectural grid for Story Architecture & Relationship canvases */
+.studio-grid-bg {
+  background-color: #121014;
+  background-image:
+    linear-gradient(to right, rgba(242, 182, 198, 0.045) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(242, 182, 198, 0.045) 1px, transparent 1px);
+  background-size: 32px 32px;
+}
+
+/* Hairline pink horizontal sweep indicator */
+.nav-line-active {
+  background-color: rgba(242, 182, 198, 0.085);
+  box-shadow: inset 0 0 0 1px rgba(242, 182, 198, 0.28);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+  }
+}
