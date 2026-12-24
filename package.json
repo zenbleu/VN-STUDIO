@@ -1,7 +1,7 @@
 {
   "name": "vn-studio",
   "private": true,
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Offline-first Visual Novel Story Development Studio",
   "type": "module",
   "main": "electron/main.js",
