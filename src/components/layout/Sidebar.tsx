@@ -60,9 +60,16 @@ export function Sidebar({
   const navContent = (
     <div className="flex h-full flex-col bg-[#171418]">
       <div className="flex h-14 items-center justify-between border-b border-[#f2b6c6]/12 px-5">
-        <span className="font-display text-base font-semibold tracking-tight text-[#f5eff1]">
-          VN <span className="text-[#f2b6c6]">Studio</span>
-        </span>
+        <div className="flex items-center gap-2.5">
+          <img
+            src={`${import.meta.env.BASE_URL}assets/aistudio/VN-Studio-App-Logo_b26b5573.jpeg`}
+            alt="VN Studio logo"
+            className="h-7 w-7 shrink-0 rounded-md border border-[#f2b6c6]/25 object-cover"
+          />
+          <span className="font-display text-base font-semibold tracking-tight text-[#f5eff1]">
+            VN <span className="text-[#f2b6c6]">Studio</span>
+          </span>
+        </div>
         <button
           type="button"
           onClick={onCloseMobile}
