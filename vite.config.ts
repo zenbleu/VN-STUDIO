@@ -6,7 +6,7 @@ import {defineConfig} from 'vite';
 
 export default defineConfig(() => {
   return {
-    base: '/VN-STUDIO/',
+    base: process.env.VITE_BASE || '/VN-STUDIO/',
     plugins: [
       react(),
       tailwindcss(),
