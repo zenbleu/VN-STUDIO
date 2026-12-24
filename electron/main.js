@@ -16,7 +16,7 @@ function createWindow() {
     minWidth: 960,
     minHeight: 640,
     title: 'VN Studio',
-    icon: path.join(__dirname, '..', 'build', 'icon.png'),
+    icon: path.join(__dirname, 'assets', 'icon.png'),
     backgroundColor: '#110f12',
     show: false,
     webPreferences: {
